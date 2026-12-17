@@ -14,27 +14,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		BOIbWTHZ1x3keXAXv0Fc/8ak+i8=
+		W6X5HV9cSKula7OjC/ilfZOMOno=
 		</data>
 		<key>Localizable.strings</key>
 		<data>
-		o01qBA3OYJcv1ayv/se6i81mhHY=
+		AVntX3diC9VtnShe27kYEQFAcko=
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		de0bjx/SM84oWyYhp/us9+D/3y4=
+		g6Npkc0uGoZA/z+VPksBI+yu+5c=
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		M+TILbY48gAkcXSs6lIxC9T1qZQ=
+		UfA4D+CTAiYfoZ6thnAfhDbzvzA=
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		zKmXxWtt6rL/nXwVY0K0Ts9n8aM=
+		LTFVou3TlIsBu4FaWkusNi9Gv0w=
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		lyYWnghMrDiv1HpjQLYeL5OmYZY=
+		kIcIwVhvyIGbHCRGncZTdC8DW6w=
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -42,19 +42,19 @@
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		lyYWnghMrDiv1HpjQLYeL5OmYZY=
+		kIcIwVhvyIGbHCRGncZTdC8DW6w=
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		n+qKG4jT37LK47HnC08udqJ3bQc=
+		X9WzH7XhVgwkWGW71MOqrXgQAFI=
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		zKmXxWtt6rL/nXwVY0K0Ts9n8aM=
+		LTFVou3TlIsBu4FaWkusNi9Gv0w=
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		KfeQ0RwaBe+k/1/VsxliuImKZ3E=
+		fUfbEwDJeJIwpFXvGPGX9LE4mho=
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		KfeQ0RwaBe+k/1/VsxliuImKZ3E=
+		fUfbEwDJeJIwpFXvGPGX9LE4mho=
 		</data>
 		<key>Modules/UserLeapKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		tEVptetExpWcf8hxBha6P0Ss3dA=
+		dVXMERhQeaaM+DN3y4hzpqOBDHM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -78,11 +78,11 @@
 		</data>
 		<key>SGProperties.plist</key>
 		<data>
-		tYGBwAniFbOq5erVmnq5Uwgor3A=
+		mZ1gq+DJCLZPlhLtvdB4TfO/eeg=
 		</data>
 		<key>sprig_web_assets.bundle/shim.js</key>
 		<data>
-		l0idckr1+AMLpZa8aK/4aFf9Ajc=
+		pxNlpARFrIwlZIPA/iuXqxZDiBk=
 		</data>
 		<key>sprig_web_assets.bundle/snippet.html</key>
 		<data>
@@ -90,11 +90,11 @@
 		</data>
 		<key>sprig_web_assets.bundle/snippet.js</key>
 		<data>
-		9bRy3C6WfrrbkXeQZPmJMHymwdM=
+		No9jTqBuJX5J7xRJjD5/pozzG1w=
 		</data>
 		<key>sprig_web_assets.bundle/sprig-web-view-sdk-latest.js</key>
 		<data>
-		HtDEXptR9M5PkcHp6WRxAZcu82M=
+		CIVJPyDQofIc1yXvgOSfBWSnBqg=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -117,35 +117,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zBYeJ6B7YSxTKnH62ygdd5HmQNmEJiOkQpRNOGMkzHs=
+			GFN5afPv/IqMuv6Lly+7YwEHU8bwPyg5lcnd9q9unLw=
 			</data>
 		</dict>
 		<key>Modules/UserLeapKit.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8DGUpKSUVoBxX/l4xtEnaOmezQ5CXCM3xhUunOS9MPM=
+			1nGGRtMa6M3fb/ngoKg6rwQ80w9v/u6XXQs9Juy9qJg=
 			</data>
 		</dict>
 		<key>Modules/UserLeapKit.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JUfLLHEZYZLxONoLCKghmPYaV186vUNmoLdJl+50zZU=
+			fW9jNJ0bmFTwvjBBXxSOvWPKa1Pp98OOO9CVKMsiwVM=
 			</data>
 		</dict>
 		<key>Modules/UserLeapKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ku9V03Zr8hoypurkinIvHqYPkdfOC9XCB/cWQw/NdCg=
+			wtn8X9rSFSAaiTgwqYCeWLWqxj1e/xJ24BkFhG9AtW8=
 			</data>
 		</dict>
 		<key>Modules/UserLeapKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aCdiq6Z7YFnZLbsiRn2EkbLXyJZR4lAnszziIJ4pTYU=
+			mzlxvHaydAiGBW0o8IrxkDueu2SXVHAWl2vPjKq0E/s=
 			</data>
 		</dict>
 		<key>Modules/UserLeapKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -159,28 +159,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aCdiq6Z7YFnZLbsiRn2EkbLXyJZR4lAnszziIJ4pTYU=
+			mzlxvHaydAiGBW0o8IrxkDueu2SXVHAWl2vPjKq0E/s=
 			</data>
 		</dict>
 		<key>Modules/UserLeapKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6O/QI1wHhjAR/PrYz2SqULDXcLAkxEaxspyeaILMDrk=
+			Ip6Qw9vBQnWe0wZR5+DCIqgyNrwc1ITvuBITyxwM9r0=
 			</data>
 		</dict>
 		<key>Modules/UserLeapKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ku9V03Zr8hoypurkinIvHqYPkdfOC9XCB/cWQw/NdCg=
+			wtn8X9rSFSAaiTgwqYCeWLWqxj1e/xJ24BkFhG9AtW8=
 			</data>
 		</dict>
 		<key>Modules/UserLeapKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lV8Et+UhNCHkyxvfkp/RpKUguikNqOYyl1i9w8DAvuw=
+			TWe9gj9Cl7q0p9MWhBRrLDgl1x3X9E9MKlCe8KuUu6A=
 			</data>
 		</dict>
 		<key>Modules/UserLeapKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -194,14 +194,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lV8Et+UhNCHkyxvfkp/RpKUguikNqOYyl1i9w8DAvuw=
+			TWe9gj9Cl7q0p9MWhBRrLDgl1x3X9E9MKlCe8KuUu6A=
 			</data>
 		</dict>
 		<key>Modules/UserLeapKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ENKnYV+lgvTtT7HSMMo4KuhN4LkM4GvaS2hj4MMJfLM=
+			jZhppV0E/CCT5Q+FQ2nYuf0jQZIocNSTrYi1gST399c=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -222,14 +222,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			S5ztVw1gfsFD4H4+k87+p2Cr6vwHNuOhkeaHmL7Ev68=
+			8IHyphJjW+QtpyGzttlrD/XXv3xK/OIiPu2/ClV7F/o=
 			</data>
 		</dict>
 		<key>sprig_web_assets.bundle/shim.js</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9Ea62dONwhdfhpoI+U/SiwZdDvnBQwO0LpNHmB1nUFM=
+			J0smzc61kys6YozVCPbLkBMdYwG71xdU66/lMR4jOwg=
 			</data>
 		</dict>
 		<key>sprig_web_assets.bundle/snippet.html</key>
@@ -243,14 +243,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cPg4oD9A+wI8EYwMDm8FUNg/Uq1vUwM8H1qVS/twGNM=
+			ZKZGstQkSmWZKO1qJHMLnYDVlxC2zbnf2p8Fy9/0heI=
 			</data>
 		</dict>
 		<key>sprig_web_assets.bundle/sprig-web-view-sdk-latest.js</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ggCv+iZaX+35jSdxcNtCdqIpPp6lA8Royasj4UTKKmw=
+			UkPQ2TYjz1LpUYosbQus2abnIiCBYa2cE+ZMTCZ8C0Q=
 			</data>
 		</dict>
 	</dict>

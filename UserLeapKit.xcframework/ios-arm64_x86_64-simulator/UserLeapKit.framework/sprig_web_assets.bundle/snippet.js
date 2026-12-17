@@ -18,6 +18,7 @@ function configure(environmentId, mobileHeadersJSON) {
         _API_URL: 'https://api.sprig.com',
         envId: environmentId,
         isMobileSDK: true,
+        nativeQuestionTypes: ['fileupload'],
         controllerSDKURL: 'shim.js',
         viewSDKURL: 'sprig-web-view-sdk-latest.js',
     };
@@ -134,6 +135,9 @@ Sprig('addListener', 'question.answered', (payload) => {
 });
 Sprig('addListener', 'display.inAppBrowser', (payload) => {
     window.webkit.messageHandlers.sprigWebController.postMessage({type: 'displayInAppBrowser', url: payload.url, surveyId: payload['survey.id'].toString()});
+});
+Sprig('addListener', 'display.fileUpload', (payload) => {
+    window.webkit.messageHandlers.sprigWebController.postMessage({type: 'displayFileUpload', payload: JSON.stringify(payload)});
 });
 Sprig.mobileTrackEvent = async (event, userId, partnerAnonymousId, properties, callbackId) => {
     const payload = { eventName: event };

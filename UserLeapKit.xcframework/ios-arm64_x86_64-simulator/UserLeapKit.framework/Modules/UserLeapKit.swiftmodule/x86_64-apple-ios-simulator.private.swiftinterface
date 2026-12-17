@@ -4,16 +4,20 @@
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -interface-compiler-version 6.1.2
 import AVFoundation
 import AVKit
+import Combine
 import CoreGraphics
 import Foundation
 import MapKit
 import Network
+import PhotosUI
 import Swift
 import SwiftUI
 import UIKit
+import UniformTypeIdentifiers
 @_exported import UserLeapKit
 import WebKit
 import _Concurrency
+import _PhotosUI_SwiftUI
 import _StringProcessing
 import _SwiftConcurrencyShims
 extension SwiftUICore.View {
@@ -305,6 +309,11 @@ extension UserLeapKit.UserLeap {
   @objc dynamic public func registerEventListener(for eventType: UserLeapKit.LifecycleEvent, listener: @escaping (Swift.Dictionary<Swift.String, Any>) -> Swift.Void)
   @objc dynamic public func unregisterAllEventListeners(for eventType: UserLeapKit.LifecycleEvent)
 }
+
+
+
+
+
 
 
 
