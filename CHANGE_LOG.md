@@ -6,6 +6,11 @@
 
 ### prerelease
 
+### 4.37.0
+- chore: Upgrade Web SDK to v2.58.0
+- add: Support for file upload question type.
+- fix: Fixes for iPhone Duo layout issues.
+
 ### 4.36.6
 - chore: Upgrade Web SDK to v2.56.2
 - fix: An active survey will now dismiss if the host app is backgrounded.
